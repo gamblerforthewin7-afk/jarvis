@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "jarvis", "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe", "runtimeArgs": ["--import", "tsx", "server/dev.ts"], "port": 5173 },
+    { "name": "jarvis-mock", "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe", "runtimeArgs": ["--import", "tsx", "test/dev-mock.ts"], "port": 5183 }
+  ]
+}

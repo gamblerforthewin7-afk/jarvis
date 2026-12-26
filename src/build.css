@@ -1,0 +1,9 @@
+.consent p { white-space: pre-line; max-height: 9em; overflow-y: auto; }
+.consent.review { width: min(60%, 60em); }
+.review pre { margin: 0.7em 0 0; max-height: min(20em, 24cqw); overflow: auto; font: 0.85em/1.45 Consolas, monospace; border: 1px solid color-mix(in srgb, var(--line) 30%, transparent); }
+.review pre span { display: block; width: max-content; min-width: 100%; padding: 0 0.6em; white-space: pre; }
+.review .added { background: rgb(60 200 90 / 0.18); }
+.review .removed { background: rgb(255 80 60 / 0.2); }
+.review button:disabled { opacity: 0.4; cursor: default; }
+.building { position: absolute; z-index: 6; left: 50%; top: 9%; translate: -50%; display: flex; gap: 1em; align-items: center; padding: 0.5em 1em; background: rgb(8 7 0 / 0.92); border: 1px solid color-mix(in srgb, var(--line) 60%, transparent); font-size: max(13px, 1cqw); }
+.building button { text-decoration: underline; }
